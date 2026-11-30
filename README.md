@@ -21,6 +21,7 @@ I do the research before the first call. I'd rather send ten messages that peopl
 GitHub is usually for code. I use it as an open toolbox: the templates and notes I actually work with, free for anyone to copy.
 
 - [**fractional-cso**](https://github.com/mgawryluk/fractional-cso): seven templates for running sales in a B2B tech company. Team structure, sales process, revenue plan, weekly status, KPIs, ICP and outreach.
+- [**fractional-cso-playbook**](https://github.com/mgawryluk/fractional-cso-playbook): how I run an engagement. The first 90 days, the monthly rhythm, and what I need from you.
 
 ## Work with me
 
