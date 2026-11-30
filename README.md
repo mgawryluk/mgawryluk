@@ -6,11 +6,11 @@ I've spent more than 15 years in sales leadership, as Head of Sales, Sales Direc
 
 ## What I do
 
-- **Sales audit:** What works, what doesn't, and what is holding growth back.
-- **Strategy for the next 6 to 12 months:** Segments, targets and a plan the team can actually follow.
-- **Outbound:** ICP, research, messaging and follow-ups, written by people for people.
-- **Team:** Hiring, onboarding and coaching SDRs, BDRs and AEs. Incentives that make sense.
-- **Pipeline and KPIs:** Pipeline reviews, a small set of numbers people trust, and a monthly report for the board.
+- **Sales audit** – What works, what doesn't, and what is holding growth back.
+- **Strategy for the next 6 to 12 months** – Segments, targets and a plan the team can actually follow.
+- **Outbound** – ICP, research, messaging and follow-ups, written by people for people.
+- **Team** – Hiring, onboarding and coaching SDRs, BDRs and AEs. Incentives that make sense.
+- **Pipeline and KPIs** – Pipeline reviews, a small set of numbers people trust, and a monthly report for the board.
 
 ## How I work
 
