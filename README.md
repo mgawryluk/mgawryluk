@@ -2,7 +2,7 @@
 
 I fix and grow B2B sales for technology companies.
 
-I've spent more than 15 years in sales leadership, as Head of Sales, Sales Director and Chief Sales Officer. Most of it was in tech and IT, with some time in manufacturing, in Poland and abroad. Today I work as a **fractional CSO / CRO**. That means a senior sales leader for a few days a week, for companies that need one but aren't ready for a full-time hire.
+I've spent more than 15 years in sales leadership, as Head of Sales, Sales Director and Chief Sales Officer. Most of it was in tech and IT, with some time in manufacturing, in Poland and abroad. Today I work as a **Fractional CSO / CRO**. That means a senior sales leader for a few days a week, for companies that need one but aren't ready for a full-time hire.
 
 ## What I do
 
