@@ -39,6 +39,6 @@ GitHub is usually for code. I use it as an open toolbox: the templates and notes
 
 ## Work with me
 
-I work remotely with companies in Poland, the rest of Europe and the US. The easiest way to start is a short call.
+I work remotely with companies in Poland, Europe and the US. The easiest way to start is a short call.
 
 [gawryluk.net](https://gawryluk.net) · [LinkedIn](https://www.linkedin.com/in/michalgawryluk) · michal@gawryluk.net
