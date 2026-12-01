@@ -8,7 +8,7 @@ I fix and grow B2B sales for technology companies. I've spent more than 15 years
 - **Strategy for the next 6 to 12 months** – Segments, targets and a plan the team can actually follow
 - **Outbound:** ICP, research, messaging and follow-ups, written by people for people
 - **Team:** Hiring, onboarding and coaching SDRs, BDRs and AEs. Incentives that make sense
-- **Pipeline and KPIs: ** Pipeline reviews, a small set of numbers people trust, and a monthly report for the board
+- **Pipeline and KPIs:** Pipeline reviews, a small set of numbers people trust, and a monthly report for the board
 
 ## How I work
 
@@ -33,9 +33,9 @@ I don't name past employers or clients here. This is the shape of it:
 
 GitHub is usually for code. I use it as an open toolbox: the templates and notes I actually work with, free for anyone to copy.
 
-- [**fractional-cso**](https://github.com/mgawryluk/fractional-cso) – Seven templates for running sales in a B2B tech company; team structure, sales process, revenue plan, weekly status, KPIs, ICP and outreach
-- [**fractional-cso-playbook**](https://github.com/mgawryluk/fractional-cso-playbook) – How I run an engagement, the first 90 days, the monthly rhythm, and what I need from you
-- [**sales-lessons-learned**](https://github.com/mgawryluk/sales-lessons-learned) – Ten short stories from 15+ years in sales; what happened, what I did, and what I'd do now
+- [**fractional-cso:**](https://github.com/mgawryluk/fractional-cso) Seven templates for running sales in a B2B tech company; team structure, sales process, revenue plan, weekly status, KPIs, ICP and outreach
+- [**fractional-cso-playbook:**](https://github.com/mgawryluk/fractional-cso-playbook) How I run an engagement, the first 90 days, the monthly rhythm, and what I need from you
+- [**sales-lessons-learned:**](https://github.com/mgawryluk/sales-lessons-learned) Ten short stories from 15+ years in sales; what happened, what I did, and what I'd do now
 
 ## Work with me
 
