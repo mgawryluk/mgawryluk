@@ -33,7 +33,7 @@ I don't name past employers or clients here. This is the shape of it:
 
 GitHub is usually for code. I use it as an open toolbox: the templates and notes I actually work with, free for anyone to copy.
 
-- [**fractional-cso**](https://github.com/mgawryluk/fractional-cso) – Seven templates for running sales in a B2B tech company; team structure, sales process, revenue plan, weekly status, KPIs, ICP and outreach
+- [**fractional-cso**](https://github.com/mgawryluk/fractional-cso) – Eight templates for running sales in a B2B tech company; team structure, sales process, revenue plan, weekly status, KPIs, ICP, outreach and deal reviews
 - [**fractional-cso-playbook**](https://github.com/mgawryluk/fractional-cso-playbook) – How I run an engagement, the first 90 days, the monthly rhythm, and what I need from you
 - [**sales-lessons-learned**](https://github.com/mgawryluk/sales-lessons-learned) – Ten short stories from 15+ years in sales; what happened, what I did, and what I'd do now
 
