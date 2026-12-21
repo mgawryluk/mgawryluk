@@ -18,15 +18,15 @@ I do the research before the first call. I'd rather send ten messages that peopl
 
 I don't name past employers or clients here. This is the shape of it:
 
-- **Business development director** at a Polish software house, now also focused on healthtech clients
+- **Business Development Director** at a Polish software house, now also focused on healthtech clients
 - **Head of Sales** at a digital product studio, through its acquisition by a larger software house
 - **Chief Growth Officer** at a data and consulting company
-- **Senior client executive** at one of the largest software consultancies in Central Europe, running long enterprise deals
+- **Senior Client Executive** at one of the largest software consultancies in Central Europe, running long enterprise deals
 - **Head of New Business** at an IT services company
 - **Head of Sales** at a B2B services company
 - **Head of Sales for the EEA** at an e-commerce and manufacturing company
 - **Head of Sales** at a manufacturing company selling to export markets
-- **Business development manager** at a global IT services company
+- **Business Development Manager** at a global IT services company
 - **Fractional CSO / CRO** alongside all of this since 2014: go-to-market strategy, sales processes, building teams and rebuilding revenue after a crisis
 
 ## On GitHub
